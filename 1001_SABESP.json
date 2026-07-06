@@ -1,0 +1,188 @@
+{
+  "linha": "1001",
+  "nome": "SABESP",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "04:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp (Spada/Celeste)"
+      },
+      {
+        "hora": "05:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp/Spada"
+      },
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "10:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "11:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp/Spada",
+        "obs": "Escolar entra no Espada na volta"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp/Spada"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "18:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp/Spada",
+        "obs": "Escolar entra no Espada na volta"
+      },
+      {
+        "hora": "19:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "20:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "21:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp/Escola/Spada"
+      },
+      {
+        "hora": "23:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "10:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "11:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp",
+        "obs": "Não opera aos domingos"
+      },
+      {
+        "hora": "18:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "19:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp via Prainha"
+      },
+      {
+        "hora": "20:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      },
+      {
+        "hora": "22:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Sabesp"
+      }
+    ]
+  }
+}

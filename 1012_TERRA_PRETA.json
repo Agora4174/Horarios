@@ -1,0 +1,421 @@
+{
+  "linha": "1012",
+  "nome": "TERRA PRETA",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "04:30",
+        "saida": "Saída Canaã CENTRO",
+        "destino": "Terminal Rodoviário"
+      },
+      {
+        "hora": "05:00",
+        "saida": "saída Canaã CEMITÉRIO",
+        "destino": "terminal rodoviário"
+      },
+      {
+        "hora": "05:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "05:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "05:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "05:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "06:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "06:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "06:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro/ ETEC"
+      },
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério/ETEC"
+      },
+      {
+        "hora": "07:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro/ETEC"
+      },
+      {
+        "hora": "07:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "07:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "08:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "09:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "10:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "10:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "11:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "11:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "12:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério\\ CARLOS FLEURY"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro\\\\ CARLOS FLEURY"
+      },
+      {
+        "hora": "13:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "14:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro/ETEC"
+      },
+      {
+        "hora": "15:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério/ETEC"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "16:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "17:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "17:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "17:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "18:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério/ETEC"
+      },
+      {
+        "hora": "18:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro/ETEC"
+      },
+      {
+        "hora": "18:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "19:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "19:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "20:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "20:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "21:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via CENTRO\\ CARLOS FLEURY"
+      },
+      {
+        "hora": "22:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro/ETEC"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "05:30",
+        "saida": "Canaã via Cemitério",
+        "destino": "SAÍDA CANAÃ"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Canaã via Centro",
+        "destino": "SAÍDA CANAÃ"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "06:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "07:25",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "08:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "08:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "09:25",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "10:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "10:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "11:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "12:25",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "13:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "13:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "14:25",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "15:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "15:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "16:25",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "17:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "18:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "19:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "20:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "20:35",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      },
+      {
+        "hora": "21:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Centro"
+      },
+      {
+        "hora": "22:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terra Preta via Cemitério"
+      }
+    ],
+    "segunda_sabado_expresso": [
+      {
+        "hora": "05:00",
+        "saida": "SAÍDA CANAÃ",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "05:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "06:00",
+        "saida": "SAÍDA CANAÃ",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "06:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "07:00",
+        "saida": "SAÍDA CANAÃ",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "07:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      },
+      {
+        "hora": "18:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Terminal Rodoviário",
+        "tipo": "Expresso"
+      }
+    ]
+  }
+}

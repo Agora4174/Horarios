@@ -1,0 +1,81 @@
+{
+  "linha": "1007",
+  "nome": "MARMELO",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "04:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "10:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "12:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "16:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "19:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "21:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva via Marmelo"
+      },
+      {
+        "hora": "23:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva via Marmelo"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "05:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "09:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "12:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo",
+        "observacao": "saída somente ao sábados"
+      },
+      {
+        "hora": "14:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      },
+      {
+        "hora": "19:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Marmelo"
+      }
+    ]
+  }
+}

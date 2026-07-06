@@ -1,0 +1,81 @@
+{
+  "linha": "1004",
+  "nome": "REMÉDIO",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio / ESCOLA"
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "11:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "12:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio / ESCOLA"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio / ESCOLA"
+      },
+      {
+        "hora": "16:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "17:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "21:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio via Rio Acima / ESCOLA"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio via Rio Acima"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "05:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio",
+        "obs": "Este horário não opera aos domingos."
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "11:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Remédio"
+      }
+    ]
+  }
+}

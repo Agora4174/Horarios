@@ -1,0 +1,177 @@
+{
+  "linha": "9540",
+  "nome": "RIO ACIMA",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "04:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "05:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "06:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "06:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "07:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "08:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "09:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "10:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "12:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "15:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "16:35",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "17:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "21:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "remedio via rio acima"
+      },
+      {
+        "hora": "22:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima via Remédio"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "05:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima",
+        "observacao": "Este horário não opera aos Domingos"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "07:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "08:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "09:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "10:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "12:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "13:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "14:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "15:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "16:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "18:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "19:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "20:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima"
+      },
+      {
+        "hora": "21:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Rio Acima",
+        "observacao": "somente aos sabados 21:40"
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "linha": "1009",
+  "nome": "PARQUE SAUSALITO",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "05:50",
+        "saida": "Portaria Caraguata - Escolar",
+        "destino": "Petrópolis/Sausalito via Caraguatá- Estrada do Governo"
+      },
+      {
+        "hora": "07:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "07:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "09:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "11:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá-"
+      },
+      {
+        "hora": "13:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "15:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "16:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "17:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá-"
+      },
+      {
+        "hora": "18:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "ROSEIRA VIA CARAGUATÁ"
+      },
+      {
+        "hora": "20:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "21:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "22:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "05:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "07:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "08:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "11:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "13:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "15:30",
+        "saida": "Terminal",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "17:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "18:30",
+        "saida": "Terminal",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "19:20",
+        "saida": "Terminal",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      },
+      {
+        "hora": "20:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Sausalito via Caraguatá"
+      }
+    ]
+  }
+}

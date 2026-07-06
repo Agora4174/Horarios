@@ -1,0 +1,80 @@
+{
+  "linha": "1003",
+  "nome": "SÃO VICENTE",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "07:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "10:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "11:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "20:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "21:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "06:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "São Vicente"
+      }
+    ]
+  }
+}

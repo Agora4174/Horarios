@@ -1,0 +1,136 @@
+{
+  "linha": "1011",
+  "nome": "MATO DENTRO",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "06:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "08:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "10:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "11:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "12:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "15:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "16:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "17:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "18:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "19:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "20:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "22:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano",
+        "observacao": "Este horário não opera aos Domingos"
+      },
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "12:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      },
+      {
+        "hora": "18:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Santo Antônio"
+      },
+      {
+        "hora": "20:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Mato Dentro via Marciano"
+      }
+    ]
+  }
+}

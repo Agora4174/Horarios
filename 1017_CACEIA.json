@@ -1,0 +1,105 @@
+{
+  "linha": "1017",
+  "nome": "CACEIA",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "07:10",
+        "saida": "Terminal",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "08:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "09:30",
+        "saida": "Terminal",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "11:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia IDA E VOLTA PELO CACEIA -"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "17:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "20:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "21:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "05:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "10:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      },
+      {
+        "hora": "18:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Caceia"
+      }
+    ]
+  }
+}

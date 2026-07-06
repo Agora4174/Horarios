@@ -1,0 +1,34 @@
+{
+  "linha": "1002",
+  "nome": "PARQUE NÁUTICO",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Pq. Náutico"
+      },
+      {
+        "hora": "06:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Pq. Náutico"
+      },
+      {
+        "hora": "15:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Pq. Náutico"
+      },
+      {
+        "hora": "18:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Pq. Náutico"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Pq. Náutico via Capoavinha"
+      }
+    ],
+    "sabados_domingos_feriados": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "linha": "1013",
+  "nome": "CAPOAVINHA",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "06:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "08:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "10:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "11:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "13:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "16:55",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "17:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "19:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "21:00",
+        "saida": "Terminal",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Pq. Náutico via Capoavinha"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "10:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      },
+      {
+        "hora": "19:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Capoavinha"
+      }
+    ]
+  }
+}

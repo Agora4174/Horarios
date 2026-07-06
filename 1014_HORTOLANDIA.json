@@ -1,0 +1,125 @@
+{
+  "linha": "1014",
+  "nome": "HORTOLANDIA",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "06:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "08:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "10:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "11:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "18:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia Via Odarico"
+      },
+      {
+        "hora": "19:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "20:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "21:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia Via Odarico"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "11:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "13:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      },
+      {
+        "hora": "19:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Hortolândia"
+      }
+    ]
+  }
+}

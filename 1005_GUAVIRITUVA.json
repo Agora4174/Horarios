@@ -1,0 +1,80 @@
+{
+  "linha": "1005",
+  "nome": "GUAVIRITUVA",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "06:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "11:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "15:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "17:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "19:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "21:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva via Marmelo"
+      },
+      {
+        "hora": "23:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva via Marmelo"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "07:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "11:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      },
+      {
+        "hora": "17:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Guavirituva"
+      }
+    ]
+  }
+}

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horários de Ônibus - Mairiporã</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        :root {
+            --bg-main: #0f172a;
+            --bg-card: #1e293b;
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --sidebar-width: 290px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background: var(--bg-main);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Navbar Superior Fixo */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), #1d4ed8);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+        .menu-toggle {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 4px 8px;
+        }
+
+        .container {
+            margin-top: 60px;
+            padding: 16px;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        /* Menu Lateral (Sidebar) */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: calc(-1 * var(--sidebar-width));
+            width: var(--sidebar-width);
+            height: 100%;
+            background: #111827;
+            box-shadow: 4px 0 10px rgba(0,0,0,0.5);
+            transition: left 0.3s ease;
+            z-index: 200;
+            padding: 20px 16px;
+            overflow-y: auto;
+        }
+
+        .sidebar.active {
+            left: 0;
+        }
+
+        .sidebar-close {
+            display: block;
+            text-align: right;
+            font-size: 26px;
+            cursor: pointer;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+
+        .menu-grupo {
+            margin-bottom: 15px;
+        }
+
+        .menu-titulo {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background: none;
+            border: none;
+            color: var(--primary);
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 10px 4px;
+            text-align: left;
+            cursor: pointer;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .menu-subitens {
+            display: block;
+            padding-left: 8px;
+            margin-top: 5px;
+        }
+
+        .sidebar-item {
+            display: block;
+            padding: 12px 10px;
+            color: var(--text);
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 4px;
+            font-size: 14px;
+            background: rgba(255,255,255,0.02);
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .sidebar-item:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            display: none;
+            z-index: 150;
+        }
+
+        .overlay.active {
+            display: block;
+        }
+
+        #busca {
+            display: block;
+            margin: 10px auto 20px auto;
+            padding: 14px 16px;
+            width: 100%;
+            border-radius: 30px;
+            border: 2px solid var(--border);
+            background: var(--bg-card);
+            color: var(--text);
+            font-size: 16px;
+            outline: none;
+        }
+
+        #busca:focus {
+            border-color: var(--primary);
+        }
+
+        #linhas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            padding: 16px;
+            border-radius: 12px;
+            cursor: pointer;
+            border: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .card h2 {
+            margin: 0 0 6px 0;
+            color: var(--primary);
+            font-size: 18px;
+        }
+
+        .card .nome-linha {
+            font-size: 12px;
+            color: var(--text-muted);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        /* Moldura Estilizada para o GIF Animado */
+        .container-gif {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 40px auto;
+            padding: 15px;
+            max-width: 320px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px dashed var(--border);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+        }
+
+        .container-gif img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+        }
+
+        #det {
+            display: none;
+        }
+
+        .acoes-detalhe {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            color: white;
+            text-align: center;
+        }
+
+        .btn-voltar { background: #475569; }
+        .btn-pdf { background: #e11d48; }
+
+        .print-area {
+            background: var(--bg-card);
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .titulo-detalhe {
+            font-size: 20px;
+            margin: 0 0 16px 0;
+            color: #fff;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 8px;
+        }
+
+        .secao-dia {
+            margin-bottom: 24px;
+        }
+
+        .secao-dia h2 {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            color: #38bdf8;
+            text-transform: uppercase;
+        }
+
+        .subsecao-fluxo h3 {
+            font-size: 13px;
+            color: #f59e0b;
+            margin: 10px 0 6px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 12px;
+            font-size: 13px;
+        }
+
+        th, td {
+            padding: 8px 10px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--text-muted);
+        }
+
+        td { color: #e2e8f0; }
+
+        .btn-whats {
+            display: inline-flex;
+            align-items: center;
+            background: #22c55e;
+            color: white !important;
+            text-decoration: none;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 12px;
+            transition: background 0.2s;
+        }
+
+        .btn-whats:hover {
+            background: #16a34a;
+        }
+
+        small {
+            color: #f43f5e;
+            display: block;
+        }
+
+        .pdf-export {
+            color: #000 !important;
+            background: #fff !important;
+            padding: 20px !important;
+        }
+        .pdf-export th { background: #f1f5f9 !important; color: #334155 !important; }
+        .pdf-export td { color: #000 !important; border-bottom: 1px solid #cbd5e1 !important; }
+        .pdf-export .titulo-detalhe { color: #000 !important; border-bottom: 2px solid #000 !important;}
+        .pdf-export .secao-dia h2 { color: #1d4ed8 !important; }
+        .pdf-export .btn-whats { background: #16a34a !important; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <div>🚌 ÔNIBUS MAIRIPORÃ</div>
+        <div style="width: 32px;"></div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-close" onclick="toggleMenu()">×</div>
+        
+        <div class="menu-grupo">
+            <button class="menu-titulo" onclick="toggleSubmenu('sub-mairipora')">Horários <span>▼</span></button>
+            <div id="sub-mairipora" class="menu-subitens">
+                <div class="sidebar-item" onclick="carregarPorCategoria('mairipora')">🏙️ Horários de Ônibus Mairiporã</div>
+            </div>
+        </div>
+
+        <div class="menu-grupo">
+            <button class="menu-titulo" onclick="toggleSubmenu('sub-inter')">Intermunicipal <span>▼</span></button>
+            <div id="sub-inter" class="menu-subitens">
+                <div class="sidebar-item" onclick="carregarPorArquivo('INTERMUNICIPAL.json')">↔️ Horários Divisa Intermunicipal</div>
+            </div>
+        </div>
+
+        <div class="menu-grupo">
+            <button class="menu-titulo" onclick="toggleSubmenu('sub-atibaia')">Atibaia <span>▼</span></button>
+            <div id="sub-atibaia" class="menu-subitens">
+                <div class="sidebar-item" onclick="carregarPorArquivo('INTERMUNICIPAL1.json')">🍓 Horários de Atibaia</div>
+            </div>
+        </div>
+
+        <div class="menu-grupo">
+            <button class="menu-titulo" onclick="toggleSubmenu('sub-particulares')">Serviços Pessoais <span>▼</span></button>
+            <div id="sub-particulares" class="menu-subitens">
+                <div class="sidebar-item" onclick="carregarPorArquivo('MOTORISTAS.json')">🚖 Táxi e Motoristas</div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="visao-lista">
+            <input id="busca" placeholder="Pesquisar linha...">
+            <div id="linhas"></div>
+            
+            <div class="container-gif">
+                <img src="ONIBUS.gif" alt="Animação Ônibus">
+            </div>
+        </div>
+        
+        <div id="det">
+            <div class="acoes-detalhe">
+                <button class="btn btn-voltar" onclick="backList()">← Voltar</button>
+                <button class="btn btn-pdf" onclick="salvarPDF()">📄 Salvar PDF</button>
+            </div>
+            <div id="conteudo-print" class="print-area"></div>
+        </div>
+    </div>
+
+    <script>
+    const lista = document.getElementById('linhas');
+    const det = document.getElementById('det');
+    const conteudoPrint = document.getElementById('conteudo-print');
+    const visaoLista = document.getElementById('visao-lista');
+    const busca = document.getElementById('busca');
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.getElementById('overlay');
+    
+    let cards = [];
+    let dadosLinhaAtual = null;
+
+    function toggleMenu() {
+        sidebar.classList.toggle('active');
+        overlay.classList.toggle('active');
+    }
+
+    function toggleSubmenu(id) {
+        const sub = document.getElementById(id);
+        sub.style.display = (sub.style.display === 'none') ? 'block' : 'none';
+    }
+
+    async function carregarPorCategoria(categoria) {
+        toggleMenu();
+        backList();
+        lista.innerHTML = '';
+        cards = [];
+        busca.placeholder = "Pesquisar linha urbana...";
+        
+        try {
+            let files = await (await fetch('index.json')).json();
+            for (const f of files) {
+                let nomeMinusculo = f.toLowerCase();
+                if(nomeMinusculo.includes('intermunicipal') || nomeMinusculo.includes('motoristas')) continue;
+
+                let d = await (await fetch(f)).json();
+                criarCard(d);
+            }
+        } catch (e) { console.error("Erro ao carregar categoria:", e); }
+    }
+
+    async function carregarPorArquivo(nomeArquivo) {
+        toggleMenu();
+        backList();
+        try {
+            let nomeLimpo = nomeArquivo.replace(/^json\//i, '');
+            let d = await (await fetch(nomeLimpo)).json();
+            show(d);
+        } catch (e) {
+            alert('Erro ao carregar o arquivo: ' + nomeArquivo);
+            console.error("Erro no fetch do arquivo:", e);
+        }
+    }
+
+    function criarCard(d) {
+        let c = document.createElement('div');
+        c.className = 'card';
+        c.dataset.t = (d.linha + ' ' + d.nome).toLowerCase();
+        c.innerHTML = `<h2>${d.linha}</h2><div class="nome-linha">${d.nome}</div>`;
+        c.onclick = () => show(d);
+        lista.appendChild(c);
+        cards.push(c);
+    }
+
+    // Tabela tradicional para Ônibus
+    function gerarTabela(listaHorarios) {
+        if (!listaHorarios || listaHorarios.length === 0) {
+            return '<p style="color: var(--text-muted); font-style: italic; padding: 0 10px;">Não opera.</p>';
+        }
+        let html = `<table>
+            <thead><tr><th>Hora</th><th>Saída</th><th>Destino</th></tr></thead>
+            <tbody>`;
+        listaHorarios.forEach(x => {
+            let obs = x.obs || x.observacao || '';
+            html += `<tr>
+                <td style="font-weight:bold; color:#34d399;">${x.hora}</td>
+                <td>${x.saida}</td>
+                <td>${x.destino}${obs ? `<small>⚠️ ${obs}</small>` : ''}</td>
+            </tr>`;
+        });
+        return html + '</tbody></table>';
+    }
+
+    // Nova tabela personalizada para Agenda de Motoristas (com link WhatsApp)
+    function gerarTabelaAgenda(listaContatos) {
+        if (!listaContatos || listaContatos.length === 0) {
+            return '<p style="color: var(--text-muted); font-style: italic; padding: 0 10px;">Nenhum contato cadastrado.</p>';
+        }
+        let html = `<table>
+            <thead><tr><th>Nome</th><th>Contato</th><th>Detalhes</th></tr></thead>
+            <tbody>`;
+        listaContatos.forEach(c => {
+            // Limpa o número para criar o link do WhatsApp (remove parênteses, espaços e traços)
+            let numeroLimpo = (c.telefone || '').replace(/\D/g, '');
+            
+            // Se o usuário não colocou o código do país (55), adiciona automaticamente
+            if (numeroLimpo.length > 0 && !numeroLimpo.startsWith('55')) {
+                numeroLimpo = '55' + numeroLimpo;
+            }
+
+            let linkWhats = numeroLimpo ? `<a href="https://wa.me/${numeroLimpo}" target="_blank" class="btn-whats">💬 WhatsApp</a>` : '';
+
+            html += `<tr>
+                <td style="font-weight:bold; color:#fff;">👤 ${c.nome || 'Não informado'}</td>
+                <td>${c.telefone || ''} ${linkWhats}</td>
+                <td style="color: var(--text-muted); font-size:12px;">${c.detalhes || ''}</td>
+            </tr>`;
+        });
+        return html + '</tbody></table>';
+    }
+
+    function show(d) {
+        dadosLinhaAtual = d;
+        visaoLista.style.display = 'none';
+        det.style.display = 'block';
+        window.scrollTo(0, 0);
+
+        let h = `<h1 class="titulo-detalhe">${d.linha} - ${d.nome}</h1>`;
+        
+        // Verifica dinamicamente se o arquivo carregado é a sua Agenda
+        const ehGuiaContatos = (d.linha === "GUIA DE CONTATOS");
+
+        const nomesDias = {
+            "segunda_sexta": "Segunda a Sexta",
+            "sabados": "Sábados",
+            "sabados_domingos_feriados": "Sábados, Domingos e Feriados",
+            "domingos_feriados": "Domingos e Feriados",
+            "TAXI": "🚖 SERVIÇOS DE TÁXI",
+            "MOTORISTAS": "🚗 MOTORISTAS PARTICULARES"
+        };
+
+        for (let dia in d.horarios) {
+            h += `<div class="secao-dia"><h2>${nomesDias[dia] || dia.toUpperCase()}</h2>`;
+            let dadosDia = d.horarios[dia];
+
+            if (ehGuiaContatos) {
+                h += gerarTabelaAgenda(dadosDia);
+            } else {
+                if (dadosDia && !Array.isArray(dadosDia) && (dadosDia.ida || dadosDia.volta)) {
+                    if (dadosDia.ida) h += `<div class="subsecao-fluxo"><h3>➡️ IDA</h3>${gerarTabela(dadosDia.ida)}</div>`;
+                    if (dadosDia.volta) h += `<div class="subsecao-fluxo"><h3>⬅️ VOLTA</h3>${gerarTabela(dadosDia.volta)}</div>`;
+                } else {
+                    h += gerarTabela(dadosDia);
+                }
+            }
+            h += `</div>`;
+        }
+        conteudoPrint.innerHTML = h;
+    }
+
+    function backList() {
+        det.style.display = 'none';
+        visaoLista.style.display = 'block';
+    }
+
+    function salvarPDF() {
+        if (!dadosLinhaAtual) return;
+        
+        conteudoPrint.classList.add('pdf-export');
+
+        const opt = {
+            margin:       10,
+            filename:     `${dadosLinhaAtual.linha}_${dadosLinhaAtual.nome}.pdf`,
+            image:        { type: 'jpeg', quality: 0.98 },
+            html2canvas:  { scale: 2, useCORS: true },
+            jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+        };
+
+        html2pdf().set(opt).from(conteudoPrint).save().then(() => {
+            conteudoPrint.classList.remove('pdf-export');
+        });
+    }
+
+    busca.oninput = e => {
+        const t = e.target.value.toLowerCase();
+        cards.forEach(c => c.style.display = c.dataset.t.includes(t) ? 'block' : 'none');
+    };
+
+    carregarPorCategoria('mairipora');
+</script>
+</body>
+</html>

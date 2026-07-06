@@ -1,0 +1,20 @@
+{
+  "linha": "GUIA DE CONTATOS",
+  "nome": "Agenda de Táxis e Motoristas",
+  "horarios": {
+    "TAXI": [
+      {
+        "nome": "Táxi Mairiporã 24 horas ",
+        "telefone": "(11) 96481-9646",
+        "detalhes": "R. Francisco Antônio Brilha, 111."
+      }
+    ],
+    "MOTORISTAS": [
+      {
+        "nome": "Gustavo",
+        "telefone": "(11) 95780-0647",
+        "detalhes": "Atende Mairiporã e Terra Preta. Viagens agendadas e Aeroportos."
+      }
+    ]
+  }
+}

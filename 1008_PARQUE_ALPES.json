@@ -1,0 +1,196 @@
+{
+  "linha": "1008",
+  "nome": "PARQUE ALPES",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "05:05",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "06:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "07:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "07:35",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "08:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "09:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "10:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "11:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "12:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "13:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "14:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "15:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "16:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "17:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "18:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "19:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "20:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "21:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "22:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "22:50",
+        "saida": "PORTARIA SAUSALITO ESCOLAR",
+        "destino": "PETRÓPOLIS/ALPES CIRCULAR"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "07:35",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "08:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "10:15",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "11:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "12:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "14:10",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "16:20",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "17:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes via Apolinário"
+      },
+      {
+        "hora": "18:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "19:50",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      },
+      {
+        "hora": "20:40",
+        "saida": "Terminal Rodoviário",
+        "destino": "Petrópolis/Alpes"
+      }
+    ]
+  }
+}
+

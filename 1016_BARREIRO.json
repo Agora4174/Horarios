@@ -1,0 +1,70 @@
+{
+  "linha": "1016",
+  "nome": "BARREIRO",
+  "horarios": {
+    "segunda_sexta": [
+      {
+        "hora": "06:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro/Via Fórum"
+      },
+      {
+        "hora": "07:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro via Pinheiral"
+      },
+      {
+        "hora": "09:30",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      },
+      {
+        "hora": "11:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro/Via Fórum"
+      },
+      {
+        "hora": "12:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      },
+      {
+        "hora": "14:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      },
+      {
+        "hora": "16:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      },
+      {
+        "hora": "18:45",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      },
+      {
+        "hora": "23:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      }
+    ],
+    "sabados_domingos_feriados": [
+      {
+        "hora": "09:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      },
+      {
+        "hora": "12:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro via Pinheiral"
+      },
+      {
+        "hora": "15:00",
+        "saida": "Terminal Rodoviário",
+        "destino": "Barreiro"
+      }
+    ]
+  }
+}
